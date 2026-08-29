@@ -53,15 +53,24 @@ The frontend currently uses a robust mock data layer for instant demonstration p
    ```bash
    cd backend
    ```
-2. Activate virtual environment:
+2. Create a virtual environment:
+   ```bash
+   python -m venv venv
+   ```
+3. Activate it:
    ```bash
    source venv/bin/activate
    ```
-3. Run migrations:
+   On Windows, use `venv\Scripts\activate` instead.
+4. Install dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
+5. Run migrations:
    ```bash
    python manage.py migrate
    ```
-4. Start the server:
+6. Start the server:
    ```bash
    python manage.py runserver
    ```
@@ -69,7 +78,7 @@ The frontend currently uses a robust mock data layer for instant demonstration p
 ## 🌐 Deployment
 
 - **Frontend**: Optimized for [Vercel](https://vercel.com). Just connect the GitHub repository and deploy the `frontend/` folder.
-- **Backend**: Ready for [Render](https://render.com) using the included `render.yaml` configuration.
+- **Backend**: Ready for [Render](https://render.com) using the included `Procfile`.
 
 ## 🎨 Design Inspiration
 The UI draws inspiration from top-tier tools like Linear, Vercel, and Stripe, focusing heavily on subtle gradients, deep dark themes, and buttery smooth micro-interactions.
